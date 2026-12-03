@@ -299,6 +299,7 @@ p{margin:0}
 .resp{list-style:none;margin:0 0 var(--s5);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
 .resp li{background:var(--surface);padding:var(--s3);color:var(--text2);font-size:15px;transition:background .4s}
 .resp li:hover{background:var(--elev)}
+.resp .resp-lead{grid-column:1/-1;background:var(--elev)}
 .resp b{display:block;font:600 17px/1.25 var(--f-head);letter-spacing:-.01em;color:var(--white);margin-bottom:8px}
 .sub{color:var(--text2);margin-bottom:14px}
 .logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#D6DDE6;border-radius:var(--r);overflow:hidden}
