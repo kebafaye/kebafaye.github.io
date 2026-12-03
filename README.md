@@ -1,11 +1,12 @@
 # kebafaye.github.io
 
-Portfolio de Kéba Faye : consultant Odoo, chef de projet ERP et ingénieur robotique (Dakar).
+Portfolio de Kéba Faye : consultant Odoo et chef de projet ERP, ingénieur en robotique, chercheur en IA (Dakar).
 
-Site statique (HTML, CSS, JavaScript), publié avec GitHub Pages.
+Site statique publié par GitHub Pages depuis la branche `main`, sans étape de build.
 
-## Mettre à jour
+- `index.html` : contenu (HTML sémantique, SEO, Open Graph, JSON-LD)
+- `style.css` : design system (couleurs, typographie, mises en page responsives)
+- `main.js` : animations et interactions (JavaScript natif, aucune dépendance)
+- `assets/` : photo, logos clients, visuels de projets, favicon, image Open Graph
 
-- **Photo** : remplacer `assets/photo.jpg` (portrait 4:5 conseillé).
-- **Logos clients** : déposer le fichier dans `assets/logos/` (par exemple `tdg.png`), puis renseigner `logo: 'assets/logos/tdg.png'` pour l'entreprise concernée dans `main.js`. Sans logo, un nom stylisé s'affiche.
-- **Références et projets** : modifier les listes `refs` et `projects` au début de `main.js`.
+Après une modification de `style.css` ou `main.js`, incrémenter le paramètre `?v=` dans `index.html` pour forcer le rafraîchissement du cache.
