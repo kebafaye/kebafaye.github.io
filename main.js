@@ -1,84 +1,85 @@
-/* Kéba Faye · portfolio. Vanilla JS, no dependencies. */
+/* Kéba Faye · portfolio · vanilla JS, no dependencies */
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  /* ---------- Hero name: masked reveal ---------- */
-  $$('.split').forEach(el => { el.innerHTML = `<span>${el.textContent}</span>`; });
+  /* ---------- hero reveal ---------- */
   requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('ready')));
   $('#yr').textContent = new Date().getFullYear();
 
-  /* ---------- Scroll reveal with stagger ---------- */
+  /* ---------- scroll reveal (staggered by siblings) ---------- */
   const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
       const el = e.target;
-      const sibs = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
-      el.style.transitionDelay = Math.min(sibs.indexOf(el), 6) * 80 + 'ms';
+      const sibs = [...el.parentElement.children].filter(c => c.classList.contains('r'));
+      el.style.transitionDelay = Math.min(sibs.indexOf(el), 6) * 70 + 'ms';
       el.classList.add('in');
       io.unobserve(el);
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  $$('.reveal').forEach(el => io.observe(el));
+    }
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  $$('.r').forEach(el => io.observe(el));
 
-  /* ---------- Counters ---------- */
-  const fmt = (v, d) => v.toFixed(d).replace('.', ',');
-  const co = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      const el = e.target, to = parseFloat(el.dataset.to), d = +(el.dataset.dec || 0);
-      co.unobserve(el);
-      if (reduce) { el.textContent = fmt(to, d); return; }
-      const t0 = performance.now(), dur = 1600;
-      const step = t => {
-        const k = Math.min((t - t0) / dur, 1);
-        el.textContent = fmt(to * (1 - Math.pow(1 - k, 4)), d);
-        if (k < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
-  }, { threshold: 0.6 });
-  $$('.count').forEach(el => co.observe(el));
-
-  /* ---------- Nav: solid on scroll, progress bar, active link ---------- */
+  /* ---------- nav state, progress bar, parallax ---------- */
   const nav = $('#nav'), bar = $('.progress');
+  const par = $$('[data-parallax]');
   let ticking = false;
   const onScroll = () => {
     const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
-    nav.classList.toggle('solid', y > 24);
+    nav.classList.toggle('solid', y > 30);
     bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+    if (!reduce && innerWidth > 1024) par.forEach(el => { el.style.translate = `0 ${y * +el.dataset.parallax}px`; });
     ticking = false;
   };
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
-  const links = $$('.menu a');
+  /* ---------- active section: nav + side rail ---------- */
+  const links = $$('.menu a'), dots = $$('.rail li');
   const so = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      const id = e.target.id;
       links.forEach(a => {
-        const on = a.getAttribute('href') === '#' + e.target.id;
+        const on = a.getAttribute('href') === '#' + id;
         a.classList.toggle('active', on);
-        on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+        on ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current');
       });
-    });
+      dots.forEach(d => d.classList.toggle('on', d.dataset.for === id));
+    }
   }, { rootMargin: '-45% 0px -50% 0px' });
   $$('main section[id]').forEach(s => so.observe(s));
 
-  /* ---------- Mobile menu ---------- */
+  /* ---------- mobile menu ---------- */
   const burger = $('#burger'), menu = $('#menu');
   const setMenu = open => {
     burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     menu.classList.toggle('open', open);
   };
   burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
   links.forEach(a => a.addEventListener('click', () => setMenu(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  document.addEventListener('click', e => { if (menu.classList.contains('open') && !e.target.closest('.nav-shell')) setMenu(false); });
 
-  /* ---------- Pointer effects (precise pointers only) ---------- */
+  /* ---------- project dialogs ---------- */
+  let opener = null;
+  $$('[data-open]').forEach(btn => btn.addEventListener('click', () => {
+    const d = document.getElementById(btn.dataset.open);
+    if (!d || typeof d.showModal !== 'function') return;
+    opener = btn;
+    d.showModal();
+    document.documentElement.style.overflow = 'hidden';
+  }));
+  $$('dialog.modal').forEach(d => {
+    d.addEventListener('close', () => { document.documentElement.style.overflow = ''; opener && opener.focus(); });
+    d.addEventListener('click', e => { if (e.target === d) d.close(); });
+    $$('[data-close]', d).forEach(b => b.addEventListener('click', () => d.close()));
+  });
+
+  /* ---------- pointer interactions (precise pointers only) ---------- */
   if (fine && !reduce) {
     $$('.glow').forEach(c => c.addEventListener('pointermove', e => {
       const r = c.getBoundingClientRect();
@@ -88,37 +89,29 @@
     $$('.btn-primary, .btn-ghost').forEach(b => {
       b.addEventListener('pointermove', e => {
         const r = b.getBoundingClientRect();
-        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px, ${(e.clientY - r.top - r.height / 2) * 0.3}px)`;
+        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.16}px, ${(e.clientY - r.top - r.height / 2) * 0.28}px)`;
       });
       b.addEventListener('pointerleave', () => { b.style.transform = ''; });
     });
-    const frame = $('.portrait .frame');
-    if (frame) {
-      frame.addEventListener('pointermove', e => {
-        const r = frame.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-        frame.style.transform = `perspective(1000px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg)`;
-      });
-      frame.addEventListener('pointerleave', () => { frame.style.transform = ''; });
-    }
+    const frame = $('.frame');
+    frame.addEventListener('pointermove', e => {
+      const r = frame.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      frame.style.transform = `perspective(1100px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg)`;
+    });
+    frame.addEventListener('pointerleave', () => { frame.style.transform = ''; });
+    frame.style.transition = 'transform .8s cubic-bezier(.16,1,.3,1)';
   }
 
-  /* ---------- Hero canvas: rotating 3D point map (SLAM-like) ---------- */
+  /* ---------- hero background: subtle rotating point map ---------- */
   const cv = $('#field'), cx = cv.getContext('2d');
   let W = 0, H = 0, pts = [], mx = 0, my = 0, running = true, raf = 0;
   const build = () => {
-    const n = W < 760 ? 650 : 1600;
+    const n = W < 760 ? 520 : 1300;
     pts = Array.from({ length: n }, () => {
       const t = Math.random();
-      if (t < 0.55) { // terrain
-        const x = (Math.random() - 0.5) * 3, z = (Math.random() - 0.5) * 3;
-        return [x, 0.6 + Math.sin(x * 2.2) * 0.06 + Math.cos(z * 2.6) * 0.06, z];
-      }
-      if (t < 0.85) { // scanned object
-        const a = Math.random() * 6.283, b = Math.acos(2 * Math.random() - 1), r = 0.45;
-        return [r * Math.sin(b) * Math.cos(a) + 0.4, r * Math.cos(b) + 0.05, r * Math.sin(b) * Math.sin(a) - 0.2];
-      }
-      const s = Math.random() < 0.5; // walls
-      return [s ? -1.5 : (Math.random() - 0.5) * 3, 0.6 - Math.random() * 1.4, s ? (Math.random() - 0.5) * 3 : -1.5];
+      if (t < 0.6) { const x = (Math.random() - 0.5) * 3.2, z = (Math.random() - 0.5) * 3.2; return [x, 0.62 + Math.sin(x * 2.2) * 0.06 + Math.cos(z * 2.6) * 0.06, z]; }
+      if (t < 0.85) { const a = Math.random() * 6.283, b = Math.acos(2 * Math.random() - 1), r = 0.42; return [r * Math.sin(b) * Math.cos(a) + 0.4, r * Math.cos(b) + 0.08, r * Math.sin(b) * Math.sin(a) - 0.2]; }
+      const s = Math.random() < 0.5; return [s ? -1.6 : (Math.random() - 0.5) * 3.2, 0.62 - Math.random() * 1.4, s ? (Math.random() - 0.5) * 3.2 : -1.6];
     });
   };
   const size = () => {
@@ -133,26 +126,21 @@
   let ang = 0, sweep = 0;
   const draw = () => {
     cx.clearRect(0, 0, W, H);
-    ang += 0.0014; sweep = (sweep + 0.008) % 6.283;
-    const a = ang + mx * 0.5, ca = Math.cos(a), sa = Math.sin(a), tl = 0.45 + my * 0.15, ct = Math.cos(tl), st = Math.sin(tl);
-    const ox = W > 1080 ? W * 0.7 : W * 0.5, oy = H * 0.55, sc = Math.min(W, H) * 1.15;
+    ang += 0.0012; sweep = (sweep + 0.007) % 6.283;
+    const a = ang + mx * 0.4, ca = Math.cos(a), sa = Math.sin(a), tl = 0.45 + my * 0.12, ct = Math.cos(tl), st = Math.sin(tl);
+    const ox = W > 1024 ? W * 0.72 : W * 0.5, oy = H * 0.56, sc = Math.min(W, H) * 1.1;
     for (const p of pts) {
       const x = p[0] * ca - p[2] * sa, z = p[0] * sa + p[2] * ca, y = p[1];
       const y2 = y * ct - z * st, z2 = y * st + z * ct + 3.4;
       const k = sc / z2, X = ox + x * k, Y = oy + y2 * k;
       if (X < 0 || X > W || Y < 0 || Y > H) continue;
-      const ap = Math.atan2(p[2], p[0]) + Math.PI;
-      const d = Math.abs(((ap - sweep + 9.42) % 6.283) - 3.1415);
-      const hot = d < 0.3 ? 1 - d / 0.3 : 0, depth = Math.max(0, Math.min(1, (4.6 - z2) / 2.4));
-      cx.fillStyle = hot > 0.05 ? `rgba(96,165,250,${0.35 + hot * 0.65})` : `rgba(148,163,184,${0.07 + depth * 0.3})`;
-      const s = (hot > 0.05 ? 1.9 : 1.1) * (0.7 + depth * 0.6);
+      const d = Math.abs(((Math.atan2(p[2], p[0]) + Math.PI - sweep + 9.42) % 6.283) - 3.1415);
+      const hot = d < 0.28 ? 1 - d / 0.28 : 0, depth = Math.max(0, Math.min(1, (4.6 - z2) / 2.4));
+      cx.fillStyle = hot > 0.05 ? `rgba(96,165,250,${0.3 + hot * 0.6})` : `rgba(148,163,184,${0.05 + depth * 0.24})`;
+      const s = (hot > 0.05 ? 1.8 : 1.1) * (0.7 + depth * 0.6);
       cx.fillRect(X, Y, s, s);
     }
     if (running && !reduce) raf = requestAnimationFrame(draw);
   };
-  new IntersectionObserver(([e]) => {
-    running = e.isIntersecting;
-    cancelAnimationFrame(raf);
-    if (running) draw();
-  }).observe(cv);
+  new IntersectionObserver(([e]) => { running = e.isIntersecting; cancelAnimationFrame(raf); if (running) draw(); }).observe(cv);
 })();

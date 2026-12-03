@@ -1,369 +1,524 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kéba Faye · Odoo Technical Consultant &amp; ERP Project Manager</title>
-<meta name="description" content="Kéba Faye, Odoo Technical Consultant et ERP Project Manager chez Senedoo à Dakar. Ingénieur en robotique et chercheur en IA : transformation numérique et systèmes intelligents.">
+<meta name="description" content="Kéba Faye is an Odoo Technical Consultant and ERP Project Manager at Senedoo in Dakar, with a Master's in Robotics and research in deep learning. Engineering Intelligence. Building What's Next.">
 <meta name="author" content="Kéba Faye">
 <link rel="canonical" href="https://kebafaye.github.io/">
-<meta name="theme-color" content="#080B12">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#070A12">
 <meta property="og:type" content="profile">
-<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Kéba Faye">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://kebafaye.github.io/">
-<meta property="og:title" content="Kéba Faye · Engineering Intelligence. Building What's Next.">
-<meta property="og:description" content="Odoo Technical Consultant &amp; ERP Project Manager chez Senedoo. Robotique et intelligence artificielle. Dakar.">
+<meta property="og:title" content="Kéba Faye · Odoo Technical Consultant & ERP Project Manager">
+<meta property="og:description" content="Engineering Intelligence. Building What's Next. ERP, robotics and artificial intelligence, from Dakar.">
 <meta property="og:image" content="https://kebafaye.github.io/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kéba Faye, Odoo Technical Consultant and ERP Project Manager">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kéba Faye · Odoo Technical Consultant & ERP Project Manager">
+<meta name="twitter:description" content="Engineering Intelligence. Building What's Next.">
 <meta name="twitter:image" content="https://kebafaye.github.io/assets/og-image.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/photo.webp">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="preload" as="image" href="assets/photo.webp" type="image/webp">
+<link rel="stylesheet" href="style.css?v=10">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Kéba Faye","url":"https://kebafaye.github.io/","image":"https://kebafaye.github.io/assets/photo.jpg","jobTitle":"Odoo Technical Consultant & ERP Project Manager","worksFor":{"@type":"Organization","name":"Senedoo"},"address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Université Numérique Cheikh Hamidou Kane"},"knowsAbout":["Odoo","ERP","Robotique","ROS2","SLAM","Deep learning","Estimation de profondeur"],"sameAs":["https://github.com/kebafaye"]}
+{"@context":"https://schema.org","@type":"Person","name":"Kéba Faye","url":"https://kebafaye.github.io/","image":"https://kebafaye.github.io/assets/photo.jpg","jobTitle":"Odoo Technical Consultant & ERP Project Manager","worksFor":{"@type":"Organization","name":"Senedoo"},"address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Université Numérique Cheikh Hamidou Kane"},"email":"mailto:kebafaye98@gmail.com","knowsAbout":["Odoo","ERP implementation","Project management","Business process analysis","Robotics","ROS 2","SLAM","Deep learning","Medical image segmentation","Depth estimation"],"sameAs":["https://github.com/kebafaye"]}
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Aller au contenu</a>
+<a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
-  <div class="wrap nav-in">
-    <a href="#top" class="brand" aria-label="Kéba Faye, retour en haut">
-      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v14M10 16l8-7M13 14l7 9" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="23" cy="9" r="2" fill="#3B82F6"/></svg>
-      <span>Kéba Faye</span>
-    </a>
-    <nav aria-label="Navigation principale">
+  <div class="nav-shell">
+    <a href="#home" class="logo" aria-label="Kéba Faye, back to top">KF<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main">
       <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#expertise">Expertise</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#research">Research</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li class="menu-cta"><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a href="#contact" class="btn btn-sm">Contact</a>
-    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <a href="#contact" class="btn btn-sm nav-cta">Let's talk</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </div>
 </header>
 
+<ol class="rail" aria-hidden="true">
+  <li data-for="home"></li><li data-for="about"></li><li data-for="expertise"></li><li data-for="projects"></li><li data-for="experience"></li><li data-for="research"></li><li data-for="stack"></li><li data-for="contact"></li>
+</ol>
+
 <main id="main">
-<!-- ============ HERO ============ -->
-<section class="hero" id="top" aria-labelledby="hero-title">
+
+<!-- =================== HERO =================== -->
+<section class="hero" id="home" aria-labelledby="hero-title">
   <canvas id="field" aria-hidden="true"></canvas>
-  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="label in-hero"><span class="pulse"></span>Dakar, Sénégal · 14.69°N 17.44°W</p>
-      <h1 id="hero-title" class="hero-name"><span class="split">Kéba</span> <span class="split">Faye</span></h1>
-      <p class="hero-role in-hero">Odoo Technical Consultant<br><span>&amp; ERP Project Manager</span></p>
-      <p class="hero-tag in-hero">Engineering Intelligence. <em>Building What's Next.</em></p>
-      <ul class="pills in-hero" aria-label="Domaines complémentaires">
-        <li>Robotics Engineer</li><li>AI Researcher</li><li>Deep Learning</li><li>Technology Innovator</li>
+      <p class="eyebrow h-in"><span class="pulse"></span>Senedoo · Dakar, Senegal</p>
+      <h1 id="hero-title" class="hero-name"><span class="line"><span>Kéba</span></span><span class="line"><span>Faye</span></span></h1>
+      <p class="hero-role h-in">Odoo Technical Consultant<br><span>&amp; ERP Project Manager</span></p>
+      <p class="hero-motto h-in">Engineering Intelligence.<br>Building What's Next.</p>
+      <p class="hero-desc h-in">I design, implement and lead technology solutions that connect business processes, enterprise systems and intelligent engineering.</p>
+      <ul class="focus h-in" aria-label="Focus areas">
+        <li><span class="mono">01</span>Odoo ERP</li>
+        <li><span class="mono">02</span>Project Management</li>
+        <li><span class="mono">03</span>Business Process Optimization</li>
+        <li><span class="mono">04</span>Robotics &amp; AI</li>
       </ul>
-      <dl class="creds in-hero">
-        <div><dt class="mono">Entreprise</dt><dd>Senedoo · Partenaire Odoo</dd></div>
-        <div><dt class="mono">Formation</dt><dd>Master 2 Robotique · UN-CHK</dd></div>
-      </dl>
-      <div class="ctas in-hero">
-        <a class="btn btn-primary" href="#projects">Voir les projets<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="btn btn-ghost" href="#contact">Me contacter</a>
+      <div class="ctas h-in">
+        <a class="btn btn-primary" href="#projects">Explore My Work<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn btn-ghost" href="#contact">Let's Collaborate</a>
       </div>
     </div>
 
-    <figure class="portrait in-hero" aria-label="Portrait de Kéba Faye">
+    <figure class="portrait h-in" data-parallax="0.06">
       <div class="frame">
-        <picture><source srcset="assets/photo.webp" type="image/webp"><img src="assets/photo.jpg" alt="Portrait de Kéba Faye à son poste de travail, devant un tableau de bord Odoo" width="880" height="1099" fetchpriority="high"></picture>
-        <span class="tint" aria-hidden="true"></span>
-        <span class="scanline" aria-hidden="true"></span>
-        <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span><span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
+        <picture>
+          <source srcset="assets/photo.webp" type="image/webp">
+          <img src="assets/photo.jpg" alt="Kéba Faye at his workstation" width="880" height="1099" fetchpriority="high">
+        </picture>
+        <span class="frame-shade" aria-hidden="true"></span>
+        <span class="scan" aria-hidden="true"></span>
+        <i class="c tl" aria-hidden="true"></i><i class="c tr" aria-hidden="true"></i><i class="c bl" aria-hidden="true"></i><i class="c br" aria-hidden="true"></i>
       </div>
-      <figcaption class="hud mono">
-        <span>ID · KF-01</span><span class="ok">● En mission</span>
+      <figcaption class="sys mono" aria-hidden="true">
+        <span class="sys-row"><b>sys</b> kf.profile</span>
+        <span class="sys-row"><b>core</b> odoo · erp · pm</span>
+        <span class="sys-row"><b>ext</b> ros2 · pytorch</span>
+        <span class="sys-row ok"><b>status</b> online</span>
       </figcaption>
-      <div class="chip c1 mono" aria-hidden="true">Odoo 18 · 19 · 20</div>
-      <div class="chip c2 mono" aria-hidden="true">ROS 2 Jazzy</div>
-      <div class="chip c3 mono" aria-hidden="true">PyTorch</div>
     </figure>
   </div>
-  <a class="scroll mono" href="#about" aria-label="Faire défiler vers la présentation"><span></span>Scroll</a>
+  <a class="scroll-cue mono" href="#about"><span aria-hidden="true"></span>Scroll</a>
 </section>
 
-<!-- ============ ABOUT ============ -->
+<!-- =================== ABOUT =================== -->
 <section class="section" id="about" aria-labelledby="about-title">
   <div class="wrap">
-    <p class="kicker reveal"><span>01</span>About Me</p>
+    <header class="sec-head">
+      <p class="kicker r"><span>01</span>About</p>
+      <h2 id="about-title" class="title r">One engineer,<br><span class="hl">one system of thought.</span></h2>
+    </header>
     <div class="about">
-      <h2 id="about-title" class="statement reveal">Je conçois et déploie des <em>systèmes d'information Odoo</em> qui structurent les entreprises, avec la rigueur d'un ingénieur formé aux <em>systèmes intelligents</em>.</h2>
-      <div class="about-side reveal">
-        <p>Chez Senedoo, partenaire Odoo à Dakar, je pilote des projets ERP de bout en bout : cadrage, paramétrage, comptabilité, paie, stocks, migrations, automatisations et formation des équipes.</p>
-        <p>Ma formation en robotique (Master 2, UN-CHK) et ma recherche en apprentissage profond nourrissent la même ambition : des systèmes qui mesurent, décident et s'améliorent. C'est ce regard d'ingénieur que j'apporte à la transformation numérique.</p>
+      <div class="about-text r">
+        <p class="lead">I am an Odoo Technical Consultant at Senedoo, an Odoo partner in Dakar. My daily work is turning business processes into reliable ERP systems: analysis, configuration, migrations, automation and user support.</p>
+        <p>My path started with applied mathematics and computer science, moved into robotics, and grew into artificial intelligence research. That engineering background shapes how I run ERP projects: measure first, model the system, test before production, and keep every change traceable.</p>
+        <blockquote class="vision">
+          <p>“Bridging enterprise technology, intelligent systems and real-world innovation.”</p>
+          <footer class="mono">Vision</footer>
+        </blockquote>
       </div>
+      <ol class="path r" aria-label="Career path">
+        <li><span class="mono">Foundation</span><h3>Applied Mathematics &amp; Computer Science</h3><p>Initial training in modelling, algorithms and programming.</p></li>
+        <li><span class="mono">Specialization</span><h3>Master 2 in Robotics</h3><p>Université Numérique Cheikh Hamidou Kane, 2025-2026. State estimation, SLAM, sensor fusion.</p></li>
+        <li><span class="mono">Research</span><h3>Artificial Intelligence</h3><p>Deep learning for depth estimation and 3D medical image segmentation.</p></li>
+        <li><span class="mono">Practice</span><h3>Odoo Technical Consultant</h3><p>ERP integration projects within Senedoo.</p></li>
+        <li class="now"><span class="mono">Direction</span><h3>Project leadership &amp; digital transformation</h3><p>Leading ERP projects from scoping to adoption.</p></li>
+      </ol>
     </div>
-    <dl class="facts">
-      <div class="fact reveal"><dt>Entreprises accompagnées chez Senedoo</dt><dd><b class="count" data-to="25">0</b></dd></div>
-      <div class="fact reveal"><dt>Pays de ces clients</dt><dd><b class="count" data-to="6">0</b></dd></div>
-      <div class="fact reveal"><dt>Erreur de trajectoire divisée par ASAF-Net</dt><dd><b>÷<span class="count" data-to="6.6" data-dec="1">0</span></b></dd></div>
-      <div class="fact reveal"><dt>Écart au capteur RGB-D, en mm</dt><dd><b class="count" data-to="8.03" data-dec="2">0</b></dd></div>
-    </dl>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-track mono">
-  <span>Odoo ERP</span><span>Paie sénégalaise</span><span>SYSCOHADA</span><span>Migration Sage → Odoo</span><span>ROS 2</span><span>Nav2</span><span>SLAM</span><span>Gaussian Splatting</span><span>Depth Anything</span><span>3D U-Net</span><span>PyTorch</span>
-  <span>Odoo ERP</span><span>Paie sénégalaise</span><span>SYSCOHADA</span><span>Migration Sage → Odoo</span><span>ROS 2</span><span>Nav2</span><span>SLAM</span><span>Gaussian Splatting</span><span>Depth Anything</span><span>3D U-Net</span><span>PyTorch</span>
-</div></div>
-
-<!-- ============ EXPERTISE ============ -->
+<!-- =================== EXPERTISE =================== -->
 <section class="section" id="expertise" aria-labelledby="exp-title">
   <div class="wrap">
-    <p class="kicker reveal"><span>02</span>Expertise</p>
-    <h2 id="exp-title" class="title reveal">Un cœur ERP,<br><em>deux piliers d'innovation.</em></h2>
-    <div class="cards3">
-      <article class="card card-main glow reveal">
-        <p class="core mono">Expertise principale</p>
-        <svg class="card-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="10" width="48" height="12" rx="3"/><rect x="8" y="26" width="22" height="28" rx="3"/><rect x="34" y="26" width="22" height="12" rx="3"/><rect x="34" y="42" width="22" height="12" rx="3"/></svg>
-        <p class="tag mono">A · ERP &amp; Odoo</p>
-        <h3>Systèmes d'information qui tiennent en production</h3>
-        <p>Du cadrage à l'adoption, sur des bases multi-sociétés et multi-pays : 25 entreprises accompagnées dans 6 pays.</p>
-        <ul class="ticks"><li>Comptabilité, analytique, budgets</li><li>Paie sénégalaise, soldes de tout compte</li><li>Stocks, achats, points de vente</li><li>Migrations Sage et montées de version</li><li>Automatisations et API XML-RPC</li></ul>
+    <header class="sec-head">
+      <p class="kicker r"><span>02</span>Expertise</p>
+      <h2 id="exp-title" class="title r">An ERP core,<br><span class="hl">two pillars of innovation.</span></h2>
+    </header>
+    <div class="pillars">
+      <article class="pillar pillar-main glow r">
+        <div class="pillar-art" aria-hidden="true">
+          <svg viewBox="0 0 320 180" class="art art-erp">
+            <g class="mods"><rect x="20" y="22" width="80" height="44" rx="8"/><rect x="120" y="22" width="80" height="44" rx="8"/><rect x="220" y="22" width="80" height="44" rx="8"/><rect x="70" y="114" width="80" height="44" rx="8"/><rect x="170" y="114" width="80" height="44" rx="8"/></g>
+            <g class="links"><path d="M60 66v24h50v24M160 66v48M260 66v24h-50v24M100 44h20M200 44h20"/></g>
+            <g class="lbl"><text x="60" y="49">ACCT</text><text x="160" y="49">STOCK</text><text x="260" y="49">PAYROLL</text><text x="110" y="141">SALES</text><text x="210" y="141">MRP</text></g>
+            <circle class="pulse-dot" r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M60 66v24h50v24"/></circle>
+            <circle class="pulse-dot" r="4"><animateMotion dur="4s" begin="1.3s" repeatCount="indefinite" path="M260 66v24h-50v24"/></circle>
+          </svg>
+        </div>
+        <p class="tag mono"><span class="core">Primary expertise</span>A · ERP &amp; Business Transformation</p>
+        <h3>Enterprise systems that hold up in production</h3>
+        <p class="pillar-desc">From process analysis to go-live: I map how a company really works, configure Odoo around it, migrate its data, automate the repetitive steps and train the people who will use it every day.</p>
+        <dl class="scope">
+          <div><dt class="mono">Companies</dt><dd>25</dd></div>
+          <div><dt class="mono">Countries</dt><dd>6</dd></div>
+          <div><dt class="mono">Odoo versions</dt><dd>18 · 19 · 20</dd></div>
+        </dl>
+        <ul class="chips"><li>Odoo ERP</li><li>Odoo Technical Consulting</li><li>ERP Implementation</li><li>Business Process Analysis</li><li>Accounting Configuration</li><li>Inventory Management</li><li>Payroll</li><li>Database Migration</li><li>Workflow Automation</li><li>Project Management</li><li>Functional &amp; Technical Analysis</li></ul>
       </article>
-      <article class="card glow reveal">
-        <svg class="card-ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M32 10v44M10 32h44"/><circle cx="32" cy="32" r="6"/><circle cx="46" cy="20" r="3"/></svg>
-        <p class="tag mono">B · Robotics · pilier complémentaire</p>
-        <h3>Robots qui perçoivent, localisent et naviguent</h3>
-        <p>Simulation, estimation d'état et autonomie avec l'écosystème ROS 2.</p>
-        <ul class="ticks"><li>ROS 2 Jazzy, Gazebo Harmonic</li><li>Nav2, SLAM Toolbox, ros2_control</li><li>EKF, UKF, filtre particulaire</li><li>SLAM visuel, ORB-SLAM3</li><li>Fusion de capteurs GPS, IMU, RGB-D</li></ul>
+      <article class="pillar glow r">
+        <div class="pillar-art" aria-hidden="true">
+          <svg viewBox="0 0 320 180" class="art art-robot">
+            <g class="rays"><path d="M160 96L40 30M160 96L90 14M160 96L160 10M160 96L230 14M160 96L280 30M160 96L300 96M160 96L20 96"/></g>
+            <g class="hits"><circle cx="40" cy="30" r="3"/><circle cx="90" cy="14" r="3"/><circle cx="160" cy="10" r="3"/><circle cx="230" cy="14" r="3"/><circle cx="280" cy="30" r="3"/><circle cx="300" cy="96" r="3"/><circle cx="20" cy="96" r="3"/></g>
+            <rect class="bot" x="130" y="96" width="60" height="38" rx="10"/><circle class="bot" cx="145" cy="146" r="10"/><circle class="bot" cx="175" cy="146" r="10"/>
+            <path class="trail" d="M10 170 C80 150 120 175 200 160 S300 150 314 168"/>
+          </svg>
+        </div>
+        <p class="tag mono">B · Robotics &amp; Autonomous Systems</p>
+        <h3>Robots that perceive, localize and navigate</h3>
+        <ul class="chips"><li>ROS 2</li><li>SLAM</li><li>Navigation2</li><li>Gazebo</li><li>Sensor Fusion</li><li>Computer Vision</li><li>Autonomous Robotics</li><li>LiDAR</li><li>Simulation</li></ul>
       </article>
-      <article class="card glow reveal">
-        <svg class="card-ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="14" cy="18" r="4"/><circle cx="14" cy="46" r="4"/><circle cx="32" cy="12" r="4"/><circle cx="32" cy="32" r="4"/><circle cx="32" cy="52" r="4"/><circle cx="50" cy="32" r="4"/><path d="M18 18l10-5M18 18l10 13M18 46l10-13M18 46l10 5M36 12l10 18M36 32h10M36 52l10-18"/></svg>
-        <p class="tag mono">C · AI &amp; Deep Learning · pilier complémentaire</p>
-        <h3>Modèles qui apprennent de données réelles</h3>
-        <p>Vision par ordinateur, profondeur, segmentation médicale et agents IA.</p>
-        <ul class="ticks"><li>PyTorch, ONNX</li><li>Estimation de profondeur, Depth Anything</li><li>Segmentation 3D, U-Net, nnU-Net</li><li>Détection YOLO</li><li>Agents IA connectés à l'ERP</li></ul>
+      <article class="pillar glow r">
+        <div class="pillar-art" aria-hidden="true">
+          <svg viewBox="0 0 320 180" class="art art-ai">
+            <g class="edges"><path d="M50 40L130 30M50 40L130 90M50 40L130 150M50 90L130 30M50 90L130 90M50 90L130 150M50 140L130 30M50 140L130 90M50 140L130 150M130 30L210 60M130 30L210 120M130 90L210 60M130 90L210 120M130 150L210 60M130 150L210 120M210 60L280 90M210 120L280 90"/></g>
+            <g class="nodes"><circle cx="50" cy="40" r="8"/><circle cx="50" cy="90" r="8"/><circle cx="50" cy="140" r="8"/><circle cx="130" cy="30" r="8"/><circle cx="130" cy="90" r="8"/><circle cx="130" cy="150" r="8"/><circle cx="210" cy="60" r="8"/><circle cx="210" cy="120" r="8"/><circle class="out" cx="280" cy="90" r="10"/></g>
+          </svg>
+        </div>
+        <p class="tag mono">C · Artificial Intelligence &amp; Data Science</p>
+        <h3>Models that learn from real data</h3>
+        <ul class="chips"><li>Python</li><li>PyTorch</li><li>Deep Learning</li><li>Medical Imaging</li><li>Computer Vision</li><li>Neural Networks</li><li>Data Analysis</li><li>AI Agents</li></ul>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ PROJECTS ============ -->
+<!-- =================== PROJECTS =================== -->
 <section class="section band" id="projects" aria-labelledby="proj-title">
   <div class="wrap">
-    <p class="kicker reveal"><span>03</span>Selected Projects</p>
-    <h2 id="proj-title" class="title reveal">Projets <em>sélectionnés</em></h2>
-    <p class="legend reveal mono"><span class="badge b-acad">Académique</span><span class="badge b-perso">Personnel</span><span class="badge b-team">Équipe</span><span class="badge b-sen">Senedoo</span></p>
-
-    <article class="feature reveal" aria-labelledby="p-asaf">
-      <div class="feature-copy">
-        <p class="meta mono"><span class="badge b-acad">Académique</span>Mémoire de Master 2 · UN-CHK · 2025-2026</p>
-        <h3 id="p-asaf">ASAF-Net</h3>
-        <p class="lede">Fusion adaptative de la profondeur RGB-D et monoculaire, appliquée au SLAM par Gaussian Splatting.</p>
-        <p>Le réseau complète la carte de profondeur d'une caméra RGB-D avec la prédiction de Depth Anything 3, recalée en mètres, et produit une carte de confiance. Encodeur ResNet-34, décodeur U-Net, porte sensible à l'échelle. Évalué sur le corpus VIGS-Fusion enregistré par un quadrirotor.</p>
-        <dl class="metrics">
-          <div><dt>Écart au capteur</dt><dd>8,03 mm <small>contre 15,07 mm (règles fixes)</small></dd></div>
-          <div><dt>Régions à compléter</dt><dd>−38 % <small>d'erreur face au monoculaire aligné</small></dd></div>
-          <div><dt>Trajectoire VIGS-Fusion</dt><dd>0,096 m <small>contre 0,626 m, soit ÷ 6,6</small></dd></div>
-        </dl>
-        <p class="stack mono">PyTorch · ResNet-34 · U-Net · Depth Anything 3 · ROS 2 · ORB-SLAM3</p>
-        <a class="link" href="https://github.com/kebafaye/asaf-net" target="_blank" rel="noopener">Code et résultats sur GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+    <header class="sec-head sec-head-row">
+      <div>
+        <p class="kicker r"><span>03</span>Selected Projects</p>
+        <h2 id="proj-title" class="title r">Selected <span class="hl">work.</span></h2>
       </div>
-      <figure class="feature-media">
-        <img src="assets/asafnet-result.jpg" alt="Carte de profondeur du capteur avec 47 % de trous, puis la même scène complétée à 100 % par ASAF-Net" width="795" height="350" loading="lazy">
-        <figcaption class="mono">Capteur : 47 % de trous → ASAF-Net : 100 % complétés · séquence de test Line-Rot</figcaption>
-      </figure>
-    </article>
+      <p class="legend r mono"><span class="badge b-sen">Senedoo</span><span class="badge b-perso">Personal</span><span class="badge b-team">Team</span><span class="badge b-acad">Academic</span></p>
+    </header>
 
-    <div class="projects">
-      <article class="proj glow reveal">
-        <p class="meta mono"><span class="badge b-perso">Personnel</span>Simulation · ROS 2 · Nav2</p>
-        <h3>AFOGEX</h3>
-        <p>Simulation d'un robot autonome d'inspection industrielle : navigation Nav2 par points de passage, cartographie SLAM Toolbox, fusion EKF, perception par détection d'objets et rapports d'inspection automatiques.</p>
-        <p class="stack mono">ROS 2 Jazzy · Nav2 · Gazebo Harmonic · YOLO · EKF</p>
-        <a class="link" href="https://github.com/kebafaye/Robot-autonome-d-inspection-de-pipelines" target="_blank" rel="noopener">Dépôt GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+    <div class="gallery">
+      <!-- 1 ERP -->
+      <article class="work glow r" aria-labelledby="w1">
+        <div class="work-media media-erp" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-bar"><i></i><i></i><i></i><span class="mono">erp / modules</span></div>
+            <div class="mock-grid">
+              <span>Accounting</span><span>Inventory</span><span>Payroll</span><span>Purchase</span><span>Point of Sale</span><span>Subscriptions</span><span>Field Service</span><span>Manufacturing</span><span>Automation</span>
+            </div>
+          </div>
+        </div>
+        <div class="work-body">
+          <p class="meta mono"><span class="badge b-sen">Senedoo</span>ERP · Business transformation</p>
+          <h3 id="w1">Odoo ERP Implementation &amp; Business Transformation</h3>
+          <p>Migrations, configuration, accounting, inventory, payroll, automation and the day-to-day running of ERP systems for client companies.</p>
+          <button class="more" type="button" data-open="d-erp">View details<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        </div>
       </article>
-      <article class="proj glow reveal">
-        <p class="meta mono"><span class="badge b-team">Équipe</span>Spark Academy 2025 · Team Teranga</p>
-        <h3>TerangaNet</h3>
-        <p>Réseau de segmentation 3D des tumeurs cérébrales sur le jeu de données BraTS 2021, à partir d'une architecture 3D U-Net. Travail d'équipe pluridisciplinaire ; un manuscrit est en préparation.</p>
-        <p class="stack mono">3D U-Net · nnU-Net · BraTS 2021 · Python</p>
+
+      <!-- 2 AFOGEX -->
+      <article class="work glow r" aria-labelledby="w2">
+        <div class="work-media media-afo" aria-hidden="true">
+          <svg viewBox="0 0 400 240">
+            <g class="grid-lines"><path d="M0 60H400M0 120H400M0 180H400M80 0V240M160 0V240M240 0V240M320 0V240"/></g>
+            <path class="pipe" d="M-10 170H140C170 170 170 90 200 90H410"/>
+            <path class="pipe pipe-in" d="M-10 170H140C170 170 170 90 200 90H410"/>
+            <g class="lidar"><path d="M250 70L190 20M250 70L250 10M250 70L320 22M250 70L360 70"/></g>
+            <rect class="rob" x="228" y="56" width="44" height="26" rx="7"/>
+            <circle class="anomaly" cx="330" cy="90" r="9"/>
+          </svg>
+          <span class="sim mono">Simulated prototype</span>
+        </div>
+        <div class="work-body">
+          <p class="meta mono"><span class="badge b-perso">Personal</span>Robotics · Industrial inspection</p>
+          <h3 id="w2">AFOGEX: Autonomous Pipeline Inspection</h3>
+          <p>A simulation prototype of an industrial inspection robot built with ROS 2, Gazebo, LiDAR and Nav2. Simulated end to end; not deployed on a real pipeline.</p>
+          <button class="more" type="button" data-open="d-afo">View details<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        </div>
       </article>
-      <article class="proj glow reveal">
-        <p class="meta mono"><span class="badge b-sen">Senedoo</span>Intégration ERP · 25 entreprises</p>
-        <h3>Projets d'intégration Odoo</h3>
-        <p>Déploiements et support réalisés au sein de Senedoo : comptabilité et analytique, stocks et achats, paie sénégalaise multi-sociétés, points de vente, migrations depuis Sage et montées de version, automatisations.</p>
-        <p class="stack mono">Odoo 18-20 · Studio · Automatisations · XML-RPC</p>
-        <a class="link" href="#experience">Voir les entreprises<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+
+      <!-- 3 TerangaNet -->
+      <article class="work glow r" aria-labelledby="w3">
+        <div class="work-media media-ter" aria-hidden="true">
+          <svg viewBox="0 0 400 240">
+            <g class="slices"><ellipse cx="200" cy="120" rx="110" ry="92"/><ellipse cx="200" cy="120" rx="88" ry="72"/></g>
+            <path class="fold" d="M120 120c20-30 40 20 60-10s40 25 60-5 30 20 40 0"/>
+            <path class="fold" d="M140 80c20 10 30-15 55 0s35-10 55 5"/>
+            <path class="fold" d="M140 160c25-10 35 15 60 0s30 10 50-5"/>
+            <circle class="seg seg-a" cx="236" cy="104" r="26"/>
+            <circle class="seg seg-b" cx="236" cy="104" r="16"/>
+            <circle class="seg seg-c" cx="236" cy="104" r="7"/>
+          </svg>
+        </div>
+        <div class="work-body">
+          <p class="meta mono"><span class="badge b-team">Team</span>AI · Medical imaging</p>
+          <h3 id="w3">TerangaNet: Medical Image Segmentation</h3>
+          <p>A 3D segmentation network for brain tumour analysis in MRI, built on the BraTS 2021 dataset by Team Teranga during Spark Academy 2025.</p>
+          <button class="more" type="button" data-open="d-ter">View details<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        </div>
       </article>
-      <article class="proj glow reveal">
-        <p class="meta mono"><span class="badge b-perso">Personnel</span>Compétition panafricaine</p>
-        <h3>PARC Engineers League 2026</h3>
-        <p>Simulation Gazebo du robot CAYTU SITO-E : rejoindre quatre AprilTags dans l'ordre donné par l'arbitre en évitant les obstacles, avec les mêmes topics que le robot réel.</p>
-        <p class="stack mono">ROS 2 Jazzy · Gazebo Harmonic · AprilTag</p>
-        <a class="link" href="https://github.com/kebafaye/PARC2026-Engineers-League" target="_blank" rel="noopener">Dépôt GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
-      </article>
-      <article class="proj glow reveal">
-        <p class="meta mono"><span class="badge b-acad">Académique</span>Estimation d'état</p>
-        <h3>Localisation de drone GPS/IMU</h3>
-        <p>Comparaison EKF, UKF et filtre particulaire 3D développé pour le projet, sur trajectoire non linéaire simulée, avec évaluation MAE et RMSE.</p>
-        <p class="stack mono">ROS 2 · robot_localization · Python</p>
-        <a class="link" href="https://github.com/kebafaye/drone_localization_ws" target="_blank" rel="noopener">Dépôt GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
-      </article>
-      <article class="proj glow reveal">
-        <p class="meta mono"><span class="badge b-perso">Personnel</span>Outil Odoo</p>
-        <h3>Dédoublonnage CRM et tutoriels Studio</h3>
-        <p>Script XML-RPC qui détecte et fusionne les pistes en double dans Odoo, accompagné de tutoriels sur Studio, les automatisations et l'ORM.</p>
-        <p class="stack mono">Python · XML-RPC · Odoo 19</p>
-        <a class="link" href="https://github.com/kebafaye/odoo-crm-dedup" target="_blank" rel="noopener">Dépôt GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+
+      <!-- 4 RGB-D -->
+      <article class="work glow r" aria-labelledby="w4">
+        <div class="work-media media-img">
+          <picture>
+            <source srcset="assets/asafnet-result.webp" type="image/webp">
+            <img src="assets/asafnet-result.jpg" alt="Depth map from the RGB-D sensor with 47% missing pixels, next to the same scene fully completed by ASAF-Net" width="795" height="350" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="work-body">
+          <p class="meta mono"><span class="badge b-acad">Academic</span>AI for robotics · Master's thesis</p>
+          <h3 id="w4">RGB-D Depth Estimation (ASAF-Net)</h3>
+          <p>Research on improving an RGB-D camera's depth with deep learning, applied to SLAM with Gaussian Splatting.</p>
+          <button class="more" type="button" data-open="d-rgbd">View details<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        </div>
       </article>
     </div>
+
+    <h3 class="subhead mono r">More work</h3>
+    <ul class="more-work">
+      <li class="r"><a href="https://github.com/kebafaye/PARC2026-Engineers-League" target="_blank" rel="noopener"><span class="mono">Robotics · Personal</span><b>PARC Engineers League 2026</b><em>Gazebo simulation of the CAYTU SITO-E robot reaching AprilTags in a referee-given order.</em><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a></li>
+      <li class="r"><a href="https://github.com/kebafaye/drone_localization_ws" target="_blank" rel="noopener"><span class="mono">State estimation · Academic</span><b>Drone localization by GPS/IMU fusion</b><em>EKF, UKF and a custom 3D particle filter compared in ROS 2.</em><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a></li>
+      <li class="r"><a href="https://github.com/kebafaye/odoo-crm-dedup" target="_blank" rel="noopener"><span class="mono">Odoo · Personal</span><b>Odoo CRM deduplication &amp; Studio tutorials</b><em>XML-RPC script that merges duplicate leads, with guides on Studio and automation.</em><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
-<!-- ============ EXPERIENCE ============ -->
+<!-- Project detail dialogs -->
+<dialog class="modal" id="d-erp" aria-labelledby="d-erp-t">
+  <div class="modal-in">
+    <button class="x" type="button" data-close aria-label="Close"><span></span><span></span></button>
+    <p class="meta mono"><span class="badge b-sen">Senedoo</span>ERP · Business transformation</p>
+    <h2 id="d-erp-t">Odoo ERP Implementation &amp; Business Transformation</h2>
+    <dl class="facts-grid">
+      <div><dt>Role</dt><dd>Odoo Technical Consultant within the Senedoo team</dd></div>
+      <div><dt>Domain</dt><dd>ERP implementation, support and migration</dd></div>
+      <div><dt>Scope</dt><dd>25 client companies in 6 countries: Senegal, Côte d'Ivoire, Mali, Kenya, France and Belgium</dd></div>
+    </dl>
+    <h3 class="mono">What the work covers</h3>
+    <ul class="ticks"><li>Accounting configuration, analytic accounting and budgets</li><li>Inventory, purchasing and point of sale</li><li>Senegalese payroll across several companies</li><li>Migrations from Sage and Odoo version upgrades</li><li>Automated actions, Studio and XML-RPC integrations</li><li>User training and ticket-based support</li></ul>
+    <p class="stack mono">Odoo 18 · 19 · 20 · Python · PostgreSQL · XML-RPC · Studio</p>
+    <a class="link" href="#experience" data-close>See the companies<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+  </div>
+</dialog>
+
+<dialog class="modal" id="d-afo" aria-labelledby="d-afo-t">
+  <div class="modal-in">
+    <button class="x" type="button" data-close aria-label="Close"><span></span><span></span></button>
+    <p class="meta mono"><span class="badge b-perso">Personal</span>Robotics · Industrial inspection</p>
+    <h2 id="d-afo-t">AFOGEX: Autonomous Pipeline Inspection</h2>
+    <p class="note">This is a <strong>simulated prototype</strong>. All inspections run in Gazebo; no real pipeline has been inspected.</p>
+    <dl class="facts-grid">
+      <div><dt>Role</dt><dd>Design and development (personal project)</dd></div>
+      <div><dt>Domain</dt><dd>Autonomous mobile robotics, industrial inspection</dd></div>
+      <div><dt>Status</dt><dd>Simulation prototype</dd></div>
+    </dl>
+    <h3 class="mono">Capabilities in simulation</h3>
+    <ul class="ticks"><li>Nav2 waypoint navigation, patrol loops and recovery behaviours</li><li>Mapping with SLAM Toolbox and EKF fusion of GPS, IMU and odometry</li><li>Object detection for anomalies such as leaks, corrosion and cracks</li><li>Operator alerts and automatic PDF inspection reports</li></ul>
+    <p class="stack mono">ROS 2 Jazzy · Gazebo Harmonic · Nav2 · LiDAR · SLAM Toolbox · YOLO · Python</p>
+    <a class="link" href="https://github.com/kebafaye/Robot-autonome-d-inspection-de-pipelines" target="_blank" rel="noopener">Repository on GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+  </div>
+</dialog>
+
+<dialog class="modal" id="d-ter" aria-labelledby="d-ter-t">
+  <div class="modal-in">
+    <button class="x" type="button" data-close aria-label="Close"><span></span><span></span></button>
+    <p class="meta mono"><span class="badge b-team">Team</span>AI · Medical imaging</p>
+    <h2 id="d-ter-t">TerangaNet: Medical Image Segmentation</h2>
+    <dl class="facts-grid">
+      <div><dt>Role</dt><dd>Programmer in Team Teranga, a multidisciplinary team</dd></div>
+      <div><dt>Context</dt><dd>Spark Academy 2025</dd></div>
+      <div><dt>Data</dt><dd>BraTS 2021, 3D brain MRI</dd></div>
+    </dl>
+    <h3 class="mono">Approach</h3>
+    <ul class="ticks"><li>3D U-Net segmentation of tumour sub-regions: whole tumour, enhancing tumour and necrotic core</li><li>Analysis of class imbalance, scanner variability and model cost</li><li>Comparison with nnU-Net based methods in the literature review</li></ul>
+    <h3 class="mono">Publication</h3>
+    <p>A collective manuscript is in preparation. No peer-reviewed result is published yet, so no score is shown here.</p>
+    <p class="stack mono">Python · 3D U-Net · nnU-Net · BraTS 2021</p>
+  </div>
+</dialog>
+
+<dialog class="modal" id="d-rgbd" aria-labelledby="d-rgbd-t">
+  <div class="modal-in">
+    <button class="x" type="button" data-close aria-label="Close"><span></span><span></span></button>
+    <p class="meta mono"><span class="badge b-acad">Academic</span>AI for robotics · Master's thesis</p>
+    <h2 id="d-rgbd-t">RGB-D Depth Estimation (ASAF-Net)</h2>
+    <dl class="facts-grid">
+      <div><dt>Role</dt><dd>Author of the Master's thesis and code</dd></div>
+      <div><dt>Institution</dt><dd>UN-CHK, 2025-2026, supervised by Prof. Abdoullah Ndoye</dd></div>
+      <div><dt>Data</dt><dd>VIGS-Fusion corpus (doi:10.57745/CI0K9G), recorded by a quadrotor</dd></div>
+    </dl>
+    <p>ASAF-Net (Adaptive Scale-Aware Fusion) completes an RGB-D depth map by fusing it with Depth Anything 3, scaled to metres on the sensor, and outputs a confidence map. ResNet-34 encoder, U-Net decoder, scale-aware gate.</p>
+    <h3 class="mono">Results reported in the thesis repository</h3>
+    <dl class="metrics">
+      <div><dt>Error vs sensor</dt><dd>8.03 mm<small>vs 15.07 mm with fixed-rule fusion</small></dd></div>
+      <div><dt>Completed regions</dt><dd>−38 %<small>error vs aligned monocular depth</small></dd></div>
+      <div><dt>VIGS-Fusion trajectory</dt><dd>0.096 m<small>vs 0.626 m with the sensor alone</small></dd></div>
+    </dl>
+    <p class="stack mono">PyTorch · ResNet-34 · U-Net · Depth Anything 3 · ROS 2 · ORB-SLAM3</p>
+    <a class="link" href="https://github.com/kebafaye/asaf-net" target="_blank" rel="noopener">Code and results on GitHub<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+  </div>
+</dialog>
+
+<!-- =================== EXPERIENCE =================== -->
 <section class="section" id="experience" aria-labelledby="xp-title">
   <div class="wrap">
-    <p class="kicker reveal"><span>04</span>Professional Experience</p>
-    <h2 id="xp-title" class="title reveal">Parcours <em>professionnel</em></h2>
-    <ol class="timeline">
-      <li class="tl reveal">
-        <div class="tl-when mono">Actuel</div>
-        <div class="tl-body">
-          <h3>Consultant Odoo &amp; Chef de projet</h3>
-          <p class="org">Senedoo · Partenaire Odoo · Dakar</p>
-          <p>Cadrage, paramétrage et déploiement Odoo, support fonctionnel tracé par tickets, formation des utilisateurs et points d'avancement pour les directions.</p>
-          <p class="sub mono">Entreprises accompagnées · 6 pays</p>
-          <ul class="logos" aria-label="Entreprises accompagnées chez Senedoo">
-            <li><img src="assets/logos/rubis.png" alt="Rubis Energy Kenya" loading="lazy"></li>
-            <li><img src="assets/logos/oryx.png" alt="Oryx Energies Côte d'Ivoire" loading="lazy"></li>
-            <li><img src="assets/logos/cofisac.png" alt="COFISAC" loading="lazy"></li>
-            <li><img src="assets/logos/tdg.jpg" alt="Maison de Fragrance, Tour de Grasse" loading="lazy"></li>
-            <li><img src="assets/logos/efi.png" alt="Eric Favre Invest" loading="lazy"></li>
-            <li><img src="assets/logos/lysa.jpg" alt="Lysa &amp; Co" loading="lazy"></li>
-            <li><img src="assets/logos/africazote.png" alt="Afric Azote" loading="lazy"></li>
-            <li><img src="assets/logos/tal.png" alt="TAL, Transport Afrique Logistique" loading="lazy"></li>
-            <li><img src="assets/logos/bama.png" alt="Groupe BAMA, Royal BTP" loading="lazy"></li>
-            <li><img src="assets/logos/laripaille.png" alt="La Ripaille" loading="lazy"></li>
-            <li><img src="assets/logos/wallace.png" alt="Wallace Sénégal" loading="lazy"></li>
-            <li><img src="assets/logos/geofleet.png" alt="GeoFleet-IN" loading="lazy"></li>
-            <li><img src="assets/logos/logifroid.png" alt="Logifroid Agro" loading="lazy"></li>
-            <li><img src="assets/logos/diparco.png" alt="Diparco, Beauty Success" loading="lazy"></li>
-            <li><img src="assets/logos/agronat.jpg" alt="Agronat Sénégal" loading="lazy"></li>
-            <li><img src="assets/logos/sitndip.jpg" alt="SITNDIP" loading="lazy"></li>
-            <li><img src="assets/logos/entracom.jpg" alt="Entracom" loading="lazy"></li>
-            <li><img src="assets/logos/reftransit.png" alt="Reference Transit" loading="lazy"></li>
-            <li><img src="assets/logos/everest.jpg" alt="Everest Finance" loading="lazy"></li>
-            <li><img src="assets/logos/kgd.jpg" alt="KGD Équipement" loading="lazy"></li>
-            <li><img src="assets/logos/mbolyama.png" alt="Mbolyama Immobilier" loading="lazy"></li>
-            <li><img src="assets/logos/malimenage.jpg" alt="Mali Ménage" loading="lazy"></li>
-            <li class="wm">UCAO</li>
-            <li class="wm">MULTILOG CI</li>
-            <li class="wm">TROPIS</li>
-          </ul>
+    <header class="sec-head">
+      <p class="kicker r"><span>04</span>Professional Experience</p>
+      <h2 id="xp-title" class="title r">Where the work <span class="hl">happens.</span></h2>
+    </header>
+    <article class="role r">
+      <div class="role-head">
+        <div>
+          <p class="mono role-when">Current position</p>
+          <h3>Odoo Technical Consultant</h3>
+          <p class="role-org">Consultant Technique Odoo · Senedoo, Odoo partner · Dakar</p>
         </div>
+        <span class="role-mark" aria-hidden="true">S</span>
+      </div>
+      <ul class="resp">
+        <li><b>Odoo development &amp; customization</b>Studio, automated actions, server actions and Python scripts.</li>
+        <li><b>Module configuration</b>Accounting, inventory, purchasing, payroll, point of sale, subscriptions and more.</li>
+        <li><b>Database migration</b>Version upgrades and data recovery from Sage.</li>
+        <li><b>Technical problem solving</b>Analysis and resolution of functional and technical issues, tracked by tickets.</li>
+        <li><b>User support</b>Training sessions and documentation for client teams.</li>
+        <li><b>ERP integration projects</b>Contribution from scoping to go-live, with functional and technical teams.</li>
+      </ul>
+      <p class="mono sub">Companies supported within Senedoo · 25 companies · 6 countries</p>
+      <ul class="logos" aria-label="Companies supported within Senedoo">
+        <li><img src="assets/logos/rubis.png" alt="Rubis Energy Kenya" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/oryx.png" alt="Oryx Energies Côte d'Ivoire" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/cofisac.png" alt="COFISAC" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/tdg.jpg" alt="Maison de Fragrance, Tour de Grasse" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/efi.png" alt="Eric Favre Invest" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/lysa.jpg" alt="Lysa &amp; Co" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/africazote.png" alt="Afric Azote" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/tal.png" alt="TAL, Transport Afrique Logistique" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/bama.png" alt="BAMA Group, Royal BTP" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/laripaille.png" alt="La Ripaille" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/wallace.png" alt="Wallace Sénégal" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/geofleet.png" alt="GeoFleet-IN" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/logifroid.png" alt="Logifroid Agro" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/diparco.png" alt="Diparco, Beauty Success" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/agronat.jpg" alt="Agronat Sénégal" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/sitndip.jpg" alt="SITNDIP" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/entracom.jpg" alt="Entracom" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/reftransit.png" alt="Reference Transit" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/everest.jpg" alt="Everest Finance" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/kgd.jpg" alt="KGD Équipement" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/mbolyama.png" alt="Mbolyama Immobilier" loading="lazy" decoding="async"></li>
+        <li><img src="assets/logos/malimenage.jpg" alt="Mali Ménage" loading="lazy" decoding="async"></li>
+        <li class="wm">UCAO</li>
+        <li class="wm">MULTILOG CI</li>
+        <li class="wm">TROPIS</li>
+      </ul>
+    </article>
+    <article class="role role-sm r">
+      <div>
+        <p class="mono role-when">Alongside</p>
+        <h3>Educational Robotics Trainer</h3>
+        <p>Introducing young learners to programming, sensors and robotics.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- =================== RESEARCH =================== -->
+<section class="section band" id="research" aria-labelledby="res-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker r"><span>05</span>Research &amp; Publications</p>
+      <h2 id="res-title" class="title r">Research <span class="hl">&amp; writing.</span></h2>
+    </header>
+    <ul class="topics r" aria-label="Research areas"><li>Deep Learning</li><li>Medical Imaging</li><li>RGB-D Depth Estimation</li><li>AI for Robotics</li><li>SLAM</li><li>State Estimation</li></ul>
+    <ol class="papers">
+      <li class="paper r">
+        <span class="mono yr">2026</span>
+        <div><h3>Improving the depth of an RGB-D camera with a deep-learning depth estimation model</h3>
+        <p class="mono">Master's thesis in Robotics · UN-CHK · Supervisor: Prof. Abdoullah Ndoye</p></div>
+        <div class="paper-end"><span class="status mono">Thesis</span><a class="icon-link" href="https://github.com/kebafaye/asaf-net" target="_blank" rel="noopener" aria-label="ASAF-Net repository on GitHub"><svg viewBox="0 0 24 24"><use href="assets/icons.svg#i-github"/></svg></a></div>
       </li>
-      <li class="tl reveal">
-        <div class="tl-when mono">2025 · 2026</div>
-        <div class="tl-body">
-          <h3>Master 2 Robotique</h3>
-          <p class="org">Université Numérique Cheikh Hamidou Kane · Pôle STN</p>
-          <p>Estimation d'état, SLAM, fusion de capteurs, mécanique des systèmes déformables. Mémoire ASAF-Net sous la direction du Pr Abdoullah Ndoye.</p>
-        </div>
+      <li class="paper r">
+        <span class="mono yr">2025</span>
+        <div><h3>TerangaNet: 3D segmentation of brain tumours on BraTS 2021</h3>
+        <p class="mono">Team Teranga · Spark Academy 2025 · Collective article</p></div>
+        <div class="paper-end"><span class="status prep mono">In preparation</span></div>
       </li>
-      <li class="tl reveal">
-        <div class="tl-when mono">2025</div>
-        <div class="tl-body">
-          <h3>Spark Academy · Team Teranga</h3>
-          <p class="org">Programme IA appliquée à la santé</p>
-          <p>Segmentation 3D des tumeurs cérébrales (BraTS 2021) en équipe pluridisciplinaire, traitement d'images médicales et classification de maladies cardiovasculaires.</p>
-        </div>
+      <li class="paper r">
+        <span class="mono yr">2026</span>
+        <div><h3>Comparing EKF, UKF and particle filtering for drone localization by GPS/IMU fusion</h3>
+        <p class="mono">Synthesis project · ROS 2 Jazzy</p></div>
+        <div class="paper-end"><span class="status mono">Report</span><a class="icon-link" href="https://github.com/kebafaye/drone_localization_ws" target="_blank" rel="noopener" aria-label="Drone localization repository on GitHub"><svg viewBox="0 0 24 24"><use href="assets/icons.svg#i-github"/></svg></a></div>
       </li>
-      <li class="tl reveal">
-        <div class="tl-when mono">En parallèle</div>
-        <div class="tl-body">
-          <h3>Formateur en robotique éducative</h3>
-          <p class="org">Transmission</p>
-          <p>Initiation des jeunes à la programmation, aux capteurs et à la robotique.</p>
-        </div>
+      <li class="paper r">
+        <span class="mono yr">2026</span>
+        <div><h3>SLAM, from probabilistic methods to neural representations</h3>
+        <p class="mono">Master-level course notes · EKF, UKF, particle filters, graph SLAM, NeRF, 3D Gaussian Splatting (in French)</p></div>
+        <div class="paper-end"><span class="status mono">Course notes</span></div>
       </li>
     </ol>
   </div>
 </section>
 
-<!-- ============ RESEARCH ============ -->
-<section class="section band" id="research" aria-labelledby="res-title">
+<!-- =================== STACK =================== -->
+<section class="section" id="stack" aria-labelledby="stack-title">
   <div class="wrap">
-    <p class="kicker reveal"><span>05</span>Research &amp; Publications</p>
-    <h2 id="res-title" class="title reveal">Recherche et <em>travaux écrits</em></h2>
-    <ul class="pubs">
-      <li class="pub reveal">
-        <span class="pub-year mono">2026</span>
-        <div><h3>Amélioration de la profondeur d'une caméra RGB-D à l'aide d'un modèle d'estimation de profondeur basé sur l'apprentissage profond</h3>
-        <p class="mono">Mémoire de Master 2 Robotique · UN-CHK · Dir. Pr Abdoullah Ndoye</p></div>
-        <span class="status s-done mono">Mémoire</span>
-      </li>
-      <li class="pub reveal">
-        <span class="pub-year mono">2025</span>
-        <div><h3>TerangaNet : segmentation 3D des tumeurs cérébrales sur BraTS 2021</h3>
-        <p class="mono">Team Teranga · Spark Academy 2025 · Article collectif</p></div>
-        <span class="status s-prep mono">En préparation</span>
-      </li>
-      <li class="pub reveal">
-        <span class="pub-year mono">2026</span>
-        <div><h3>SLAM : de l'approche probabiliste aux représentations neuronales</h3>
-        <p class="mono">Polycopié de cours niveau Master · EKF, UKF, filtres particulaires, SLAM par graphes, NeRF, 3D Gaussian Splatting</p></div>
-        <span class="status s-done mono">Support de cours</span>
-      </li>
-      <li class="pub reveal">
-        <span class="pub-year mono">2026</span>
-        <div><h3>Comparaison EKF, UKF et filtre particulaire pour la localisation d'un drone par fusion GPS/IMU</h3>
-        <p class="mono">Projet de synthèse · ROS 2 Jazzy</p></div>
-        <span class="status s-done mono">Rapport</span>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section class="section" id="skills" aria-labelledby="sk-title">
-  <div class="wrap">
-    <p class="kicker reveal"><span>06</span>Technical Skills</p>
-    <h2 id="sk-title" class="title reveal">Boîte à <em>outils</em></h2>
-    <div class="skills">
-      <div class="skill reveal"><h3 class="mono">ERP &amp; Odoo</h3><ul><li>Odoo 18 · 19 · 20</li><li>Comptabilité SYSCOHADA</li><li>Paie sénégalaise</li><li>Stocks · Achats · POS</li><li>Abonnements · Field Service</li><li>Fabrication · Qualité</li><li>Studio · Automatisations</li><li>XML-RPC · ORM</li></ul></div>
-      <div class="skill reveal"><h3 class="mono">Robotics</h3><ul><li>ROS 2 Jazzy</li><li>Gazebo Harmonic</li><li>Nav2 · SLAM Toolbox</li><li>robot_localization</li><li>ros2_control</li><li>ORB-SLAM3</li><li>RViz2 · Foxglove</li><li>ANSYS Workbench</li></ul></div>
-      <div class="skill reveal"><h3 class="mono">AI &amp; Data</h3><ul><li>PyTorch</li><li>ONNX</li><li>U-Net · ResNet</li><li>Depth Anything</li><li>YOLO</li><li>NumPy · Pandas</li><li>Kalman · filtres particulaires</li><li>Agents IA</li></ul></div>
-      <div class="skill reveal"><h3 class="mono">Engineering</h3><ul><li>Python</li><li>Linux · Ubuntu</li><li>Git · GitHub</li><li>LaTeX</li><li>HTML · CSS · JavaScript</li><li>Conduite de projet</li><li>Formation</li><li>Français</li></ul></div>
+    <header class="sec-head">
+      <p class="kicker r"><span>06</span>Technology Stack</p>
+      <h2 id="stack-title" class="title r">The <span class="hl">toolbox.</span></h2>
+    </header>
+    <div class="stack-grid">
+      <div class="stack-col r"><h3 class="mono">ERP</h3><ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-odoo"/></svg>Odoo</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-postgresql"/></svg>PostgreSQL</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-python"/></svg>Python</li></ul></div>
+      <div class="stack-col r"><h3 class="mono">Robotics</h3><ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-ros"/></svg>ROS 2</li>
+        <li><span class="glyph" aria-hidden="true">Gz</span>Gazebo</li>
+        <li><span class="glyph" aria-hidden="true">N2</span>Nav2</li>
+        <li><span class="glyph" aria-hidden="true">SL</span>SLAM</li></ul></div>
+      <div class="stack-col r"><h3 class="mono">AI</h3><ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-pytorch"/></svg>PyTorch</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-opencv"/></svg>OpenCV</li>
+        <li><span class="glyph" aria-hidden="true">DL</span>Deep Learning</li></ul></div>
+      <div class="stack-col r"><h3 class="mono">Development</h3><ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-python"/></svg>Python</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-javascript"/></svg>JavaScript</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-git"/></svg>Git</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-linux"/></svg>Linux</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#i-docker"/></svg>Docker</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ CONTACT ============ -->
+<!-- =================== CONTACT =================== -->
 <section class="contact" id="contact" aria-labelledby="ct-title">
+  <div class="contact-glow" aria-hidden="true"></div>
   <div class="wrap contact-in">
-    <p class="kicker light"><span>07</span>Contact</p>
-    <h2 id="ct-title" class="contact-title">Un ERP à fiabiliser,<br>un robot à faire naviguer,<br><em>un modèle à entraîner ?</em></h2>
-    <div class="contact-row">
-      <a class="contact-big" href="mailto:kebafaye98@gmail.com">kebafaye98@gmail.com<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
-      <ul class="contact-links">
-        <li><a href="tel:+221775224005"><span class="mono">Téléphone</span>+221 77 522 40 05</a></li>
-        <li><a href="https://wa.me/221775224005" target="_blank" rel="noopener"><span class="mono">WhatsApp</span>Écrire un message</a></li>
-        <li><a href="https://github.com/kebafaye" target="_blank" rel="noopener"><span class="mono">GitHub</span>kebafaye</a></li>
-      </ul>
+    <p class="kicker r"><span>07</span>Contact</p>
+    <h2 id="ct-title" class="contact-title r">Let's build something <span class="hl">meaningful.</span></h2>
+    <p class="contact-desc r">Have a project in mind? Looking for an ERP consultant or technology partner? Let's connect.</p>
+    <div class="contact-grid r">
+      <a class="contact-card cc-main" href="mailto:kebafaye98@gmail.com"><span class="mono">Email</span><b>kebafaye98@gmail.com</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+      <a class="contact-card" href="https://github.com/kebafaye" target="_blank" rel="noopener"><span class="mono">GitHub</span><b>kebafaye</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
+      <a class="contact-card" href="https://wa.me/221775224005" target="_blank" rel="noopener"><span class="mono">WhatsApp</span><b>+221 77 522 40 05</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg></a>
     </div>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in mono"><span>© <span id="yr">2026</span> Kéba Faye</span><span>Dakar · Guédiawaye, Sénégal</span><a href="#top">Haut de page ↑</a></div>
+  <div class="wrap foot-in mono">
+    <span class="logo logo-sm">KF<span aria-hidden="true">.</span></span>
+    <span>© <span id="yr">2026</span> Kéba Faye · Dakar, Senegal</span>
+    <a href="#home">Back to top ↑</a>
+  </div>
 </footer>
-<script src="main.js?v=8" defer></script>
+<script src="main.js?v=10" defer></script>
 </body>
 </html>
