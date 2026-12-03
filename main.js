@@ -48,7 +48,8 @@
   wall.innerHTML = refs.map(r => `<div class="logo reveal" title="${esc(r.name)}">${
     r.logo ? `<img src="${esc(r.logo)}" alt="${esc(r.name)}" loading="lazy" onerror="this.outerHTML='<span class=&quot;wordmark&quot;>${esc(r.short)}</span>'">`
            : `<span class="wordmark">${esc(r.short)}<small>${esc(r.sector.split(' · ')[0])}</small></span>`}</div>`).join('');
-  document.getElementById('refs').innerHTML = refs.map((r, i) => `
+  const refsEl = document.getElementById('refs');
+  if (refsEl) refsEl.innerHTML = refs.map((r, i) => `
     <article class="ref reveal"><div class="ref-top"><h3>${esc(r.name)}</h3><span class="mono num">${String(i + 1).padStart(2, '0')}</span></div>
     <p class="mono sector">${esc(r.sector)}</p><p>${esc(r.scope)}</p><p class="mono mods">${esc(r.mods)}</p></article>`).join('');
   document.getElementById('projects').innerHTML = projects.map(p => {

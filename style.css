@@ -97,7 +97,7 @@ h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em;font-weigh
 .head-row{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-bottom:56px}
 .head-row .title{margin-bottom:0}
 .side{max-width:360px;color:var(--dim);font-size:15px;margin:0}
-.logo-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:56px}
+.logo-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .logo{height:120px;display:grid;place-items:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px;background:#F4F3EE;transition:background .3s}
 .logo:hover{background:#fff}
 .logo img{max-width:132px;max-height:64px;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.1);opacity:.7;transition:filter .4s,opacity .4s,transform .4s var(--ease)}
